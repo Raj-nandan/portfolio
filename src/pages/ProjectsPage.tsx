@@ -5,6 +5,9 @@ import zapierImg from '@/asset/zapier.png';
 import healthcheckImg from '@/asset/healthcheck.png';
 import imsImg from '@/asset/ims.png';
 import docsAgentImg from '@/asset/docs-agent.png';
+import macStyleImg from '@/asset/mac-style.png';
+import agenticRagImg from '@/asset/agentic-rag.png';
+import kubePlaygroundImg from '@/asset/kube-playground.png';
 
 const arts = [
   'linear-gradient(135deg, var(--c1), var(--c3))',
@@ -23,6 +26,9 @@ const projects = [
   { name: 'IMS — Incident Management System', desc: 'Event-driven IMS: high-throughput signal ingestion via Redis Streams, debouncing/dedup, incident state machine with mandatory RCA, real-time SSE dashboard, polyglot persistence.', tags: ['NestJS', 'TypeScript', 'Redis', 'PostgreSQL', 'MongoDB'], github: 'https://github.com/Raj-nandan/incident-management-system', live: 'https://github.com/Raj-nandan/incident-management-system', image: imsImg, art: arts[2] },
   { name: 'docs-agent — SDLC Doc Generator', desc: 'CLI agent turning a project brief into a full SDLC doc set (BRD→QA). Ollama writes; Jev (OpenRouter) makes typed decisions with confidence thresholds; guardrails and audit log.', tags: ['Node.js', 'TypeScript', 'Ollama', 'OpenRouter', 'CLI'], github: 'https://github.com/Raj-nandan/docs-agent', live: 'https://github.com/Raj-nandan/docs-agent', image: docsAgentImg, art: arts[3] },
   { name: 'HealthCheck — API Observability Stack', desc: 'Observability pipeline simulating a chaotic API: chaos generator, Prometheus metrics, Loki logs, Grafana dashboards. Dockerized.', tags: ['Node.js', 'Prometheus', 'Loki', 'Grafana', 'Docker'], github: 'https://github.com/Raj-nandan/HealthCheck', live: 'https://github.com/Raj-nandan/HealthCheck', image: healthcheckImg, art: arts[4] },
+  { name: 'Mac Style — Rust Windows Notch, Dock & Genie', desc: 'Pure-Rust Windows desktop companion built on Win32, Direct2D, D3D11, and DirectComposition: Dynamic Island notch with media/timer, magnified Dock with taskbar guard, and GPU Genie Effect.', tags: ['Rust', 'Win32', 'Direct2D', 'Direct3D 11', 'DirectComposition'], github: 'https://github.com/Raj-nandan/mac-style', live: 'https://github.com/Raj-nandan/mac-style', image: macStyleImg, art: arts[5] },
+  { name: 'Agentic RAG — Self-Correcting LangGraph Pipeline', desc: 'Agentic RAG state graph with LangGraph and Groq: routes queries, grades Pinecone KB retrieval, falls back to Tavily web search, rewrites weak queries, and guards against hallucinations.', tags: ['Python', 'LangGraph', 'Groq', 'Pinecone', 'Tavily'], github: 'https://github.com/Raj-nandan/agentic-rag', live: 'https://github.com/Raj-nandan/agentic-rag', image: agenticRagImg, art: arts[6] },
+  { name: 'Kube Playground — Interactive Kubernetes Lab', desc: 'Observable K8s lab: Fastify microservices, Istio mesh, HPA autoscaling, and in-cluster k6 load Jobs. Control API streams pod lifecycles, topology, and live metrics via SSE to a Next.js UI.', tags: ['Kubernetes', 'Fastify', 'Next.js', 'Istio', 'k6'], github: 'https://github.com/Raj-nandan/kube-playground', live: 'https://github.com/Raj-nandan/kube-playground', image: kubePlaygroundImg, art: arts[7] },
 ];
 
 export default function ProjectsPage() {
