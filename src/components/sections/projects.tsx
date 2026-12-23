@@ -2,8 +2,8 @@ import { navigate } from '@/lib/router';
 import { Github, Globe } from 'lucide-react';
 import taskflowImg from '@/asset/taskflow.png';
 import zapierImg from '@/asset/zapier.png';
-import healthcheckImg from '@/asset/healthcheck.png';
-import imsImg from '@/asset/ims.png';
+import agenticRagImg from '@/asset/agentic-rag.png'
+import macStyleImg from '@/asset/mac-style.png'
 
 
 const arts = [
@@ -14,10 +14,11 @@ const arts = [
 ];
 
 const projects = [
-  { name: 'TaskFlow — Distributed Background-Job System', desc: 'Async job platform: API queues report jobs in ms; workers process and store results in MinIO with signed URLs. Atomic claims, idempotency, tenant isolation, k6 load tests, full observability.', tags: ['Java 21', 'Spring Boot', 'PostgreSQL', 'RabbitMQ', 'MinIO'], github: 'https://github.com/Raj-nandan/Taskflow', live: 'https://taskflow.architecture.rajnandan.online/', image: taskflowImg, art: arts[0] },
-  { name: 'Zapier Monorepo — Workflow Automation Engine', desc: 'Zapier-style automation: triggers, chained actions, templating, OAuth connections, run history/replay, dashboard analytics, idempotent webhooks, Kafka outbox.', tags: ['TypeScript', 'Node.js', 'PostgreSQL', 'Kafka', 'Redis'], github: 'https://github.com/Raj-nandan/zapier-monorepo', image: zapierImg, art: arts[1] },
-  { name: 'HealthCheck — API Observability Stack', desc: 'Observability pipeline simulating a chaotic API: chaos generator, Prometheus metrics, Loki logs, Grafana dashboards. Dockerized.', tags: ['Node.js', 'Prometheus', 'Loki', 'Grafana', 'Docker'], github: 'https://github.com/Raj-nandan/HealthCheck', live: 'https://github.com/Raj-nandan/HealthCheck', image: healthcheckImg, art: arts[2] },
-  { name: 'IMS — Incident Management System', desc: 'Event-driven IMS: high-throughput signal ingestion via Redis Streams, debouncing/dedup, incident state machine with mandatory RCA, real-time SSE dashboard, polyglot persistence.', tags: ['NestJS', 'TypeScript', 'Redis', 'PostgreSQL', 'MongoDB'], github: 'https://github.com/Raj-nandan/incident-management-system', live: 'https://github.com/Raj-nandan/incident-management-system', image: imsImg, art: arts[3] },
+   { name: 'Agentic RAG — Self-Correcting LangGraph Pipeline', desc: 'Agentic RAG state graph with LangGraph and Groq: routes queries, grades Pinecone KB retrieval, falls back to Tavily web search, rewrites weak queries, and guards against hallucinations.', tags: ['Python', 'LangGraph', 'Groq', 'Pinecone', 'Tavily'], github: 'https://github.com/Raj-nandan/agentic-rag', live: 'https://github.com/Raj-nandan/agentic-rag', image: agenticRagImg, art: arts[0] },
+   { name: 'Mac Style — Rust Windows Notch, Dock & Genie', desc: 'Pure-Rust Windows desktop companion built on Win32, Direct2D, D3D11, and DirectComposition: Dynamic Island notch with media/timer, magnified Dock with taskbar guard, and GPU Genie Effect.', tags: ['Rust', 'Win32', 'Direct2D', 'Direct3D 11', 'DirectComposition'], github: 'https://github.com/Raj-nandan/mac-style', live: 'https://github.com/Raj-nandan/mac-style', image: macStyleImg, art: arts[1] },
+  { name: 'TaskFlow — Distributed Background-Job System', desc: 'Async job platform: API queues report jobs in ms; workers process and store results in MinIO with signed URLs. Atomic claims, idempotency, tenant isolation, k6 load tests, full observability.', tags: ['Java 21', 'Spring Boot', 'PostgreSQL', 'RabbitMQ', 'MinIO'], github: 'https://github.com/Raj-nandan/Taskflow', live: 'https://taskflow.architecture.rajnandan.online/', image: taskflowImg, art: arts[2] },
+  { name: 'Zapier Monorepo — Workflow Automation Engine', desc: 'Zapier-style automation: triggers, chained actions, templating, OAuth connections, run history/replay, dashboard analytics, idempotent webhooks, Kafka outbox.', tags: ['TypeScript', 'Node.js', 'PostgreSQL', 'Kafka', 'Redis'], github: 'https://github.com/Raj-nandan/zapier-monorepo', image: zapierImg, art: arts[3] },
+  
 ];
 
 export default function Projects() {

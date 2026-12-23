@@ -21,7 +21,7 @@ export default function Shell({ children }: { children: ReactNode }) {
         >
           <div className="mark text-center" aria-hidden="true">Raj Nandan</div>
           <div className="flex flex-wrap items-center justify-between gap-2.5 text-xs" style={{ color: 'var(--muted)' }}>
-            <span>Last updated · October 30, 2026</span>
+            <span>Last updated · December 23, 2026</span>
             <span style={{ fontFamily: "var(--font-sans)" }}>© 2026 Raj Nandan</span>
           </div>
         </footer>
